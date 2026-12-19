@@ -1,4 +1,4 @@
-FROM node:26.13-slim
+FROM node:26.15.1-slim
 
 COPY --from=ghcr.io/pnpm/pnpm:12-alpine /opt/pnpm /opt/pnpm
 
